@@ -20,11 +20,28 @@ database_url = URL.create(
     database=os.getenv("DB_NAME", "edutrack_ai")
 )
 
-ssl_context = {
-    "ssl": {
-        "ca": str(BASE_DIR / "certs" / "ca.pem")
+# Load TiDB SSL certificate
+ssl_ca_path = os.getenv("DB_SSL_CA_PATH")
+ssl_ca_content = os.getenv("DB_SSL_CA")
+
+if ssl_ca_content:
+    ssl_context = {
+        "ssl": {
+            "ca": ssl_ca_content
+        }
     }
-}
+elif ssl_ca_path:
+    ssl_context = {
+        "ssl": {
+            "ca": ssl_ca_path
+        }
+    }
+else:
+    ssl_context = {
+        "ssl": {
+            "ca": str(BASE_DIR / "certs" / "ca.pem")
+        }
+    }
 
 engine = create_engine(
     database_url,
