@@ -1,0 +1,51 @@
+
+# =========================
+# ENVIRONMENT & SECRETS
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# PYTHON
+# =========================
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# =========================
+# FRONTEND
+# =========================
+node_modules/
+dist/
+build/
+npm-debug.log*
+
+# =========================
+# UPLOADED FILES
+# =========================
+backend/uploads/
+uploads/
+
+# =========================
+# LOCAL DATABASE FILES
+# =========================
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# LOGS
+# =========================
+*.log
+
+# =========================
+# EDITOR FILES
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
