@@ -154,3 +154,27 @@ Developed as a full-stack academic project using AI, machine learning, and web d
 ## 📄 License
 
 This project is developed for educational and learning purposes.
+
+
+## 📸 Project Screenshots
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/dashboard.png)
+
+### Student Management
+![Student Management](screenshots/students.png)
+
+### Marks and Attendance
+![Marks and Attendance](screenshots/attendance.png)
+
+### AI Risk Prediction
+![AI Risk Prediction](screenshots/risk-prediction.png)
+
+### Faculty Management
+![Faculty Management](screenshots/faculty-management.png)
+
+### Student Report Management
+![Student Report](screenshots/student-report.png)
